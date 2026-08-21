@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #F0F4FF;
+  color: #0D1B3E;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #E8F1FD; }
+::-webkit-scrollbar-thumb { background: #1086F4; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #0A6BC4; }
